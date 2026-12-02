@@ -1,16 +1,16 @@
 # Knowledge Refresh Report
 
-Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
+Run started 2026-12-02T02:43:56.994Z, finished 2026-12-02T02:44:05.592Z (UTC).
 
 | Metric | Count |
 | --- | ---: |
 | Sources checked | 93 |
-| Changed (new snapshot) | 90 |
+| Changed (new snapshot) | 89 |
 | Unchanged | 0 |
-| Failed | 3 |
-| New facts | 470 |
+| Failed | 4 |
+| New facts | 469 |
 
-## Changed sources (90)
+## Changed sources (89)
 
 | Source | Product | Latest title |
 | --- | --- | --- |
@@ -38,14 +38,13 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | dbvisualizer-features | DbVisualizer | Features |
 | delta-lake-docs | Delta Lake | Welcome to the Delta Lake documentation |
 | duckdb-docs-stable | DuckDB | Redirecting&hellip; |
-| duckdb-release-notes | DuckDB | Releases: duckdb/duckdb |
+| duckdb-release-notes | DuckDB | Releases |
 | dynamodb-docs | DynamoDB | What is Amazon DynamoDB? |
-| dynamodb-release-notes | DynamoDB | Document history for DynamoDB |
+| dynamodb-release-notes | DynamoDB | Document history |
 | elasticsearch-docs | Elasticsearch | Elasticsearch documentation |
 | elasticsearch-release-notes | Elasticsearch | Elasticsearch release notes |
 | gcs-docs | Google Cloud Storage | Cloud Storage documentation |
 | github-copilot-mcp | GitHub Copilot | Model Context Protocol (MCP) |
-| h2-docs | H2 | One moment, please... |
 | hive-docs | Apache Hive | Documentation |
 | hudi-docs | Apache Hudi | Overview |
 | iceberg-docs | Apache Iceberg | Documentation 🔗 |
@@ -60,7 +59,7 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | milvus-docs | Milvus | Welcome to Milvus Docs! |
 | modelcontextprotocol-spec-2025-06-18 | Model Context Protocol | Specification |
 | mongodb-compass | MongoDB Compass | MongoDB Compass: The free GUI tool for data exploration. |
-| mongodb-manual | MongoDB | What is MongoDB? |
+| mongodb-manual | MongoDB | What is MongoDB? An Overview of the Database |
 | mongodb-release-notes | MongoDB | Release Notes |
 | motherduck-docs | MotherDuck | MotherDuck documentation |
 | mysql-reference | MySQL | MySQL 9.7 Reference Manual |
@@ -74,9 +73,9 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | opensearch-release-notes | OpenSearch | Version history |
 | oracle-26ai-docs | Oracle | Oracle AI Database 26ai |
 | oracle-26ai-whats-new | Oracle | Oracle AI Database Oracle AI Database New Features, Release 26ai |
-| pinecone-docs | Pinecone | Pinecone Database |
-| postgres-docs-current | PostgreSQL | PostgreSQL 18.6 Documentation |
-| postgres-release-notes-current | PostgreSQL | PostgreSQL: Documentation: 18: Appendix E. Release Notes |
+| pinecone-docs | Pinecone | Pinecone Docs |
+| postgres-docs-current | PostgreSQL | PostgreSQL 19.0 Documentation |
+| postgres-release-notes-current | PostgreSQL | PostgreSQL: Documentation: 19: Appendix E. Release Notes |
 | qdrant-docs | Qdrant | Qdrant Documentation |
 | questdb-docs | QuestDB | Introduction |
 | redis-commands | Redis | Commands |
@@ -105,15 +104,16 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | yugabytedb-release-notes | YugabyteDB | Releases |
 | yugabytedb-ysql-api | YugabyteDB | YSQL API reference |
 
-## Failed sources (3)
+## Failed sources (4)
 
 | Source | Product | Error |
 | --- | --- | --- |
 | firebird-docs | Firebird | HTTP 403 |
 | firebird-release-notes | Firebird | HTTP 403 |
+| h2-docs | H2 | fetch failed |
 | presto-docs | Presto | HTTP 403 |
 
-## New facts by product (470)
+## New facts by product (469)
 
 | Product | New facts |
 | --- | ---: |
@@ -133,11 +133,11 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | SQL Server | 12 |
 | SQLite | 12 |
 | Snowflake | 12 |
-| PostgreSQL | 11 |
 | MySQL | 10 |
-| Redis | 10 |
+| PostgreSQL | 10 |
+| Redis | 9 |
+| MariaDB | 8 |
 | Apache Cassandra | 7 |
-| MariaDB | 7 |
 | Trino | 7 |
 | AWS S3 Tables | 6 |
 | Amazon S3 | 6 |
