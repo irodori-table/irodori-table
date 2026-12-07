@@ -52,7 +52,7 @@ tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "fs", 
 # permissive `oracle-rs` crate. See https://irodori-table.github.io/irodori-docs/data-source-coverage-strategy.html (SRC-004).
 # Inspect explicit transactions on the job's exclusively locked SQLx handle.
 # This is the native SQLite library already linked by sqlx-sqlite.
-libsqlite3-sys = { version = "0.37", default-features = false }
+libsqlite3-sys = { version = "0.40", default-features = false }
 sqlx = { version = "0.9", default-features = false, features = [
     "runtime-tokio",
     # Without a TLS feature sqlx is compiled with no TLS support at all: an
