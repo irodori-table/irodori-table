@@ -139,9 +139,13 @@ function selectInstallableRelease(releases) {
 }
 
 function isInstallableRelease(candidate) {
+  // Prereleases (alpha/beta) are never offered through the catalog: it is what
+  // the app installs by default, and `v0.1.9-alpha.1` would otherwise sort
+  // above `v0.1.9` in compareVersions.
   return Boolean(
     candidate &&
     !candidate.draft &&
+    !candidate.prerelease &&
     candidate.tag_name &&
     candidate.assets?.some((asset) => asset.name?.endsWith(".tar.gz")),
   );
