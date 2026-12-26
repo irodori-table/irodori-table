@@ -76,6 +76,7 @@ fn datalake_release_request() -> ExtensionInstallRequest {
 #[tokio::test]
 #[ignore = "downloads pinned public feature releases; run with an isolated XDG_DATA_HOME"]
 async fn feature_releases_install_toggle_and_uninstall() {
+    #[allow(deprecated)] // see install_crypto_provider in lib.rs
     let _ = rustls::crypto::ring::default_provider().install_default();
     let app = tauri::Builder::default()
         .any_thread()
@@ -176,6 +177,7 @@ async fn feature_releases_install_toggle_and_uninstall() {
 #[tokio::test]
 #[ignore = "requires a Memgraph server on 127.0.0.1:17687 and network access to GitHub Releases"]
 async fn memgraph_release_installs_connects_queries_metadata_and_uninstalls() {
+    #[allow(deprecated)] // see install_crypto_provider in lib.rs
     let _ = rustls::crypto::ring::default_provider().install_default();
     let app = tauri::Builder::default()
         .any_thread()

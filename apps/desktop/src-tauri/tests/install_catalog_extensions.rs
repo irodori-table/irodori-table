@@ -91,6 +91,7 @@ async fn install_ids_from_env() {
         .collect();
     assert!(!ids.is_empty(), "IRODORI_INSTALL_IDS is empty");
 
+    #[allow(deprecated)] // see install_crypto_provider in lib.rs
     let _ = rustls::crypto::ring::default_provider().install_default();
     let catalog: Value = serde_json::from_slice(
         &std::fs::read(catalog_path()).expect("read registry/catalog/index.json"),

@@ -1,11 +1,7 @@
-import writeXlsxFile from "write-excel-file/browser";
+import writeXlsxFile, {
+  type CellObject as XlsxCell,
+} from "write-excel-file/browser";
 import type { ResultLike } from "./result-export";
-
-type XlsxCell = {
-  value: string | number | boolean;
-  type: typeof String | typeof Number | typeof Boolean;
-  fontWeight?: "bold";
-};
 
 // An empty cell is represented by `null` (not a cell object with a null value).
 function xlsxCell(value: unknown): XlsxCell | null {
