@@ -2605,7 +2605,7 @@ dependencies = [
 
 [[package]]
 name = "irodori-connector-host"
-version = "0.17.0"
+version = "0.17.1-alpha.1"
 dependencies = [
  "libloading 0.9.1",
  "serde_json",
@@ -2701,7 +2701,7 @@ dependencies = [
 
 [[package]]
 name = "irodori-table-desktop"
-version = "0.17.0"
+version = "0.17.1-alpha.1"
 dependencies = [
  "async-trait",
  "base64 0.23.1",

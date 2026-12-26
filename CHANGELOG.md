@@ -16,6 +16,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The stable auto-update channel follows published, non-prerelease GitHub
   Releases for `v*` tags.
 
+## [0.17.1-alpha.1] - 2026-12-26
+
+Alpha prerelease: lightweight Linux packages only, not on the stable channel.
+
+### Security
+
+- Update serde_json, tao, libsqlite3-sys, serde and pin-project-lite past
+  RustSec advisories and yanked releases.
+
+### Changed
+
+- Update the Rust, npm and GitHub Actions dependencies, including the GTK and
+  Tauri stack; the vendored glib patch is no longer needed.
+
 ## [0.17.0] - 2026-11-28
 
 ### Added
