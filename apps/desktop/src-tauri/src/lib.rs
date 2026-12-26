@@ -19,6 +19,11 @@ pub mod security;
 /// and the updater plugin all build clients independently of irodori-generate,
 /// so installing it inside that crate is not enough. Ignoring the `Err` is
 /// deliberate: it only reports that a provider was already installed.
+///
+/// rustls 0.23.49 deprecated the ring provider for lacking post-quantum key
+/// exchange. Moving to aws-lc-rs would change the TLS stack every client uses,
+/// so that is a decision of its own rather than part of a dependency update.
+#[allow(deprecated)]
 fn install_crypto_provider() {
     let _ = rustls::crypto::ring::default_provider().install_default();
 }
