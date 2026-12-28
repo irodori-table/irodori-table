@@ -47,7 +47,7 @@
     "@codemirror/lang-sql": "^6.10.0",
     "@codemirror/lint": "^6.9.8",
     "@codemirror/state": "^6.7.6",
-    "@codemirror/view": "^6.44.4",
+    "@codemirror/view": "^6.44.5",
     "@icons-pack/react-simple-icons": "^13.16.0",
     "@replit/codemirror-indentation-markers": "^6.5.3",
     "@replit/codemirror-vim": "^6.4.0",
@@ -90,7 +90,7 @@
     "oxfmt": "0.84.0",
     "oxlint": "^1.99.0",
     "typescript": "~7.1.2",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.0.5"
   },
   "overrides": {
