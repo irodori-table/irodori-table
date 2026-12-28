@@ -2588,7 +2588,7 @@ name = "irodori-completion"
 version = "0.9.6"
 source = "git+https://github.com/irodori-table/irodori-kit?tag=v0.9.6#29cb1da55fb69d188c2fb4506d72312b3194cefe"
 dependencies = [
- "irodori-sql",
+ "irodori-sql 0.3.0",
  "serde",
  "ts-rs",
 ]
@@ -2626,7 +2626,7 @@ version = "0.9.6"
 source = "git+https://github.com/irodori-table/irodori-kit?tag=v0.9.6#29cb1da55fb69d188c2fb4506d72312b3194cefe"
 dependencies = [
  "irodori-error",
- "irodori-sql",
+ "irodori-sql 0.3.0",
  "llama-cpp-2",
  "reqwest",
  "rustls",
@@ -2700,6 +2700,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "irodori-sql"
+version = "0.3.1"
+source = "git+https://github.com/irodori-table/irodori-sql?tag=v0.3.1#d51835ec4cd897f37735e8720a55ea93375a848d"
+dependencies = [
+ "thiserror 2.0.18",
+ "tracing",
+]
+
+[[package]]
 name = "irodori-table-desktop"
 version = "0.17.1-alpha.1"
 dependencies = [
@@ -2717,7 +2726,7 @@ dependencies = [
  "irodori-proxy",
  "irodori-secure-store",
  "irodori-security",
- "irodori-sql",
+ "irodori-sql 0.3.1",
  "libloading 0.9.1",
  "libsqlite3-sys",
  "minisign-verify",
