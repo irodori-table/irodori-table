@@ -78,6 +78,16 @@ export function TerminalView({ active }: { active: boolean }) {
     });
 
     let disposed = false;
+    // Input typed, or a terminal report emitted, before the session has an id.
+    // Windows' ConPTY asks for the cursor position as it starts and prints
+    // nothing until it is told, so this must not be dropped.
+    let pending = "";
+    const dataSub = term.onData((data) => {
+      const id = idRef.current;
+      if (id) void ptyWrite(id, data);
+      else pending += data;
+    });
+
     void ptySpawn({ cols: term.cols, rows: term.rows }, (event: PtyEvent) => {
       if (disposed) return;
       if (event.type === "data") {
@@ -87,16 +97,17 @@ export function TerminalView({ active }: { active: boolean }) {
       }
     })
       .then((id) => {
+        if (disposed) {
+          void ptyKill(id);
+          return;
+        }
         idRef.current = id;
+        if (pending) void ptyWrite(id, pending);
+        pending = "";
       })
       .catch((error) => {
         term.write(`\r\n\x1b[31m${String(error)}\x1b[0m\r\n`);
       });
-
-    const dataSub = term.onData((data) => {
-      const id = idRef.current;
-      if (id) void ptyWrite(id, data);
-    });
 
     const resizeObserver = new ResizeObserver(() => {
       fit.fit();

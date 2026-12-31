@@ -287,9 +287,11 @@ textarea::placeholder {
   --titlebar-connection-width: clamp(320px, 46vw, 640px);
   --titlebar-icon: calc(16px * var(--titlebar-scale));
   display: grid;
+  /* The sides keep their content's width and the connection switcher gives way,
+   * so menu labels are never squeezed. */
   grid-template-columns:
-    minmax(0, 1fr) minmax(0, var(--titlebar-connection-width))
-    minmax(0, 1fr);
+    minmax(max-content, 1fr) minmax(0, var(--titlebar-connection-width))
+    minmax(max-content, 1fr);
   gap: 8px;
   padding: 0 8px;
   /* One rung above the shell default, so the top bar reads a touch larger
@@ -388,6 +390,7 @@ textarea::placeholder {
 
 .menubar-item {
   position: relative;
+  flex: none;
   display: inline-flex;
   align-items: center;
   align-self: stretch;
@@ -400,6 +403,7 @@ textarea::placeholder {
   color: var(--muted);
   background: transparent;
   font-size: inherit;
+  white-space: nowrap;
   cursor: pointer;
 }
 

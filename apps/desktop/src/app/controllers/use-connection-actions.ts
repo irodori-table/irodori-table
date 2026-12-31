@@ -20,7 +20,6 @@ import {
   repairBuiltinSampleProfile,
   sanitizedProfile,
   sqliteSampleProfile,
-  sqliteSampleSeedSql,
   startConnectionAttempt,
   validateDraft,
   withStarterProfiles,
@@ -678,8 +677,8 @@ export function useConnectionActions(deps: ConnectionActionsDeps) {
     await connectProfile(draft);
   }
 
-  // Empty-state CTA: create (or reuse) the in-memory SQLite sample, connect,
-  // and seed its demo tables so the first workspace is explorable right away.
+  // Empty-state CTA: create (or reuse) the in-memory SQLite sample and connect.
+  // The backend seeds its demo tables on every connect.
   async function openSqliteSample() {
     const existing = profiles.find(
       (profile) => profile.id === sqliteSampleProfile().id,
@@ -694,15 +693,7 @@ export function useConnectionActions(deps: ConnectionActionsDeps) {
       setActiveConnectionId(sample.id);
       return;
     }
-    await connectProfile(sample, async (connectionId) => {
-      for (const sql of sqliteSampleSeedSql) {
-        await queryService.execute({
-          connectionId,
-          sql,
-          maxRows: 1,
-          timeoutMs: 10_000,
-        });
-      }
+    await connectProfile(sample, async () => {
       // Persist the sample profile only once it actually connected, so a
       // failed attempt doesn't leave a dead "SQLite Sample" entry behind.
       setProfiles((current) =>

@@ -16,6 +16,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The stable auto-update channel follows published, non-prerelease GitHub
   Releases for `v*` tags.
 
+## [0.17.1] - 2026-12-31
+
+### Fixed
+
+- Windows: connecting to any database ended the application with a stack
+  overflow. The main thread now reserves 8 MiB, as it has on Linux and macOS.
+- **Open SQLite sample** failed with `table orders has no column named
+  product_id`. The sample's tables are now created in one place.
+- Menu labels no longer wrap character by character in a narrow window.
+- Windows: the terminal stayed blank, because the shell was waiting for a reply
+  that was dropped. It also started in `C:\Windows` instead of the working
+  folder.
+
+The changes listed under 0.17.1-alpha.1 are part of this release.
+
 ## [0.17.1-alpha.1] - 2026-12-26
 
 Alpha prerelease: lightweight Linux packages only, not on the stable channel.

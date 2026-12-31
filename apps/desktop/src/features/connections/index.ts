@@ -12,7 +12,6 @@ export {
   sanitizedProfile,
   settingsProfileFromJson,
   sqliteSampleProfile,
-  sqliteSampleSeedSql,
   validateDraft,
   withStarterProfiles,
   withUniqueProfileIds,
