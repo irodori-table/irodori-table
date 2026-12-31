@@ -228,7 +228,16 @@ fn resolve_cwd(cwd: Option<String>) -> IrodoriResult<Option<PathBuf>> {
             "terminal cwd must be a directory",
         ));
     }
-    Ok(Some(canonical))
+    Ok(Some(without_verbatim_prefix(canonical)))
+}
+
+/// Windows canonicalizes to `\\?\C:\…`, which cmd.exe takes for a network path
+/// and refuses to start in.
+fn without_verbatim_prefix(path: PathBuf) -> PathBuf {
+    match path.to_str().and_then(|text| text.strip_prefix(r"\\?\")) {
+        Some(plain) if plain.as_bytes().get(1) == Some(&b':') => PathBuf::from(plain),
+        _ => path,
+    }
 }
 
 fn env_flag_enabled(name: &str) -> bool {
@@ -259,6 +268,17 @@ mod tests {
             resolve_shell(Some("  ".to_string())).unwrap(),
             default_shell()
         );
+    }
+
+    #[test]
+    fn a_drive_path_loses_its_verbatim_prefix() {
+        let plain = |path: &str| without_verbatim_prefix(PathBuf::from(path));
+        assert_eq!(plain(r"\\?\C:\work"), PathBuf::from(r"C:\work"));
+        assert_eq!(
+            plain(r"\\?\UNC\host\share"),
+            PathBuf::from(r"\\?\UNC\host\share")
+        );
+        assert_eq!(plain("/home/me"), PathBuf::from("/home/me"));
     }
 
     #[test]
