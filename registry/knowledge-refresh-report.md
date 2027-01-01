@@ -1,16 +1,16 @@
 # Knowledge Refresh Report
 
-Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
+Run started 2027-01-01T15:01:02.444Z, finished 2027-01-01T15:01:09.937Z (UTC).
 
 | Metric | Count |
 | --- | ---: |
 | Sources checked | 93 |
-| Changed (new snapshot) | 90 |
+| Changed (new snapshot) | 91 |
 | Unchanged | 0 |
-| Failed | 3 |
-| New facts | 470 |
+| Failed | 2 |
+| New facts | 476 |
 
-## Changed sources (90)
+## Changed sources (91)
 
 | Source | Product | Latest title |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | clickhouse-docs | ClickHouse | Home - ClickHouse Documentation |
 | cloud-spanner-docs | Cloud Spanner | Spanner documentation |
 | cloud-spanner-release-notes | Cloud Spanner | Spanner release notes Stay organized with collections Save and categorize content based on your preferences. |
-| cockroachdb-release-notes | CockroachDB | CockroachDB Releases Overview |
+| cockroachdb-release-notes | CockroachDB | Cockroach Labs Releases Overview |
 | couchbase-docs | Couchbase | For AI agents: |
 | databricks-sql-docs | Databricks | Data warehousing on Databricks |
 | datagrip-features | DataGrip | DataGrip features overview |
@@ -38,14 +38,14 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | dbvisualizer-features | DbVisualizer | Features |
 | delta-lake-docs | Delta Lake | Welcome to the Delta Lake documentation |
 | duckdb-docs-stable | DuckDB | Redirecting&hellip; |
-| duckdb-release-notes | DuckDB | Releases: duckdb/duckdb |
+| duckdb-release-notes | DuckDB | Releases |
 | dynamodb-docs | DynamoDB | What is Amazon DynamoDB? |
-| dynamodb-release-notes | DynamoDB | Document history for DynamoDB |
+| dynamodb-release-notes | DynamoDB | Document history |
 | elasticsearch-docs | Elasticsearch | Elasticsearch documentation |
 | elasticsearch-release-notes | Elasticsearch | Elasticsearch release notes |
 | gcs-docs | Google Cloud Storage | Cloud Storage documentation |
 | github-copilot-mcp | GitHub Copilot | Model Context Protocol (MCP) |
-| h2-docs | H2 | One moment, please... |
+| h2-docs | H2 | H2 Database Engine |
 | hive-docs | Apache Hive | Documentation |
 | hudi-docs | Apache Hudi | Overview |
 | iceberg-docs | Apache Iceberg | Documentation 🔗 |
@@ -56,27 +56,28 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | irodori-extension-repository-index | Irodori Extensions | Irodori connector repository index |
 | mariadb-docs | MariaDB | MariaDB Server Documentation |
 | mariadb-release-notes | MariaDB | MariaDB Release Notes |
-| memgraph-docs | Memgraph | Memgraph documentation |
+| memgraph-docs | Memgraph | Build with Memgraph |
 | milvus-docs | Milvus | Welcome to Milvus Docs! |
 | modelcontextprotocol-spec-2025-06-18 | Model Context Protocol | Specification |
 | mongodb-compass | MongoDB Compass | MongoDB Compass: The free GUI tool for data exploration. |
-| mongodb-manual | MongoDB | What is MongoDB? |
+| mongodb-manual | MongoDB | What is MongoDB? An Overview of the Database |
 | mongodb-release-notes | MongoDB | Release Notes |
 | motherduck-docs | MotherDuck | MotherDuck documentation |
 | mysql-reference | MySQL | MySQL 9.7 Reference Manual |
 | mysql-release-notes | MySQL | MySQL :: MySQL 9.7 Release Notes |
 | neo4j-browser-docs | Neo4j | Neo4j Browser |
 | neo4j-cypher-manual | Neo4j | Introduction |
-| neo4j-graph-data-science | Neo4j Graph Data Science | The Neo4j Graph Data Science Library Manual v2026.10 |
+| neo4j-graph-data-science | Neo4j Graph Data Science | The Neo4j Graph Data Science Library Manual v2026.11 |
 | neon-docs | Neon | Neon Docs |
 | openai-mcp-connectors | OpenAI API | MCP servers |
-| opensearch-docs | OpenSearch | OpenSearch Links |
+| opensearch-docs | OpenSearch | OpenSearch documentation |
 | opensearch-release-notes | OpenSearch | Version history |
 | oracle-26ai-docs | Oracle | Oracle AI Database 26ai |
 | oracle-26ai-whats-new | Oracle | Oracle AI Database Oracle AI Database New Features, Release 26ai |
-| pinecone-docs | Pinecone | Pinecone Database |
-| postgres-docs-current | PostgreSQL | PostgreSQL 18.6 Documentation |
-| postgres-release-notes-current | PostgreSQL | PostgreSQL: Documentation: 18: Appendix E. Release Notes |
+| pinecone-docs | Pinecone | Pinecone Docs |
+| postgres-docs-current | PostgreSQL | PostgreSQL 19.0 Documentation |
+| postgres-release-notes-current | PostgreSQL | PostgreSQL: Documentation: 19: Appendix E. Release Notes |
+| presto-docs | Presto | Presto Documentation ¶ |
 | qdrant-docs | Qdrant | Qdrant Documentation |
 | questdb-docs | QuestDB | Introduction |
 | redis-commands | Redis | Commands |
@@ -93,7 +94,7 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | sqlite-changes | SQLite | Release History |
 | sqlite-docs | SQLite | SQLite Documentation |
 | sqlserver-docs | SQL Server | SQL Server technical documentation |
-| supabase-docs | Supabase | Supabase Documentation |
+| supabase-docs | Supabase | Supabase Docs |
 | tidb-docs | TiDB | TiDB Self-Managed |
 | timescaledb-docs | TimescaleDB | Tiger Data Documentation |
 | trino-docs | Trino | Trino documentation # |
@@ -105,15 +106,14 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | yugabytedb-release-notes | YugabyteDB | Releases |
 | yugabytedb-ysql-api | YugabyteDB | YSQL API reference |
 
-## Failed sources (3)
+## Failed sources (2)
 
 | Source | Product | Error |
 | --- | --- | --- |
 | firebird-docs | Firebird | HTTP 403 |
 | firebird-release-notes | Firebird | HTTP 403 |
-| presto-docs | Presto | HTTP 403 |
 
-## New facts by product (470)
+## New facts by product (476)
 
 | Product | New facts |
 | --- | ---: |
@@ -133,11 +133,11 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | SQL Server | 12 |
 | SQLite | 12 |
 | Snowflake | 12 |
-| PostgreSQL | 11 |
 | MySQL | 10 |
-| Redis | 10 |
+| PostgreSQL | 10 |
+| Redis | 9 |
+| MariaDB | 8 |
 | Apache Cassandra | 7 |
-| MariaDB | 7 |
 | Trino | 7 |
 | AWS S3 Tables | 6 |
 | Amazon S3 | 6 |
@@ -164,6 +164,7 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | Neon | 6 |
 | OpenAI API | 6 |
 | Pinecone | 6 |
+| Presto | 6 |
 | Qdrant | 6 |
 | RedisInsight | 6 |
 | Schemars | 6 |
@@ -179,6 +180,7 @@ Run started 2026-11-01T13:29:50.746Z, finished 2026-11-01T13:29:57.045Z (UTC).
 | Apache Hudi | 2 |
 | TiDB | 2 |
 | Apache IoTDB | 1 |
+| H2 | 1 |
 | QuestDB | 1 |
 
 _Generated by `tools/knowledge/refresh-report.mjs` from the scheduled knowledge refresh. The knowledge SQLite DB itself is gitignored; this report and the regenerated cheatsheets are the reviewable output. Mirrored to the public docs site (`irodori-docs`)._
